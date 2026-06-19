@@ -1,0 +1,16 @@
+Test Case ID: CFS_SIGNUP_001
+
+Test Title: Verify username uniqueness is case insensitive during signup.
+
+Pre-conditions: A user with the exact username 'Ahsan' must already be successfully registered in the database.
+
+Test Steps:
+1. Navigate to [https://confessme.online](https://confessme.online).
+2. Click on the "create one" link below the login button to open the Signup window
+3. Enter ahsan in the 'Choose a username' field.
+4. Fill in dummy data for email, password, and confirm password.
+5. Observe the real-time username validation message.
+
+Expected Result: The realtime validation should display an error: "Username already taken".
+
+Actual Result & Status (Pass/Fail): Real-time validation shows "Username is available" and the system successfully registers the duplicate user ahsan. [STATUS: FAIL - BUG RAISED]
